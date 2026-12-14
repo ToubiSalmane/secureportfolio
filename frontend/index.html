@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecurePortfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>SecurePortfolio</h1>
+        <p>Decentralized Professional Portfolio Management</p>
+        <button id="connectBtn">Connect MetaMask</button>
+        <p id="walletAddress">Wallet not connected</p>
+        <p id="networkStatus"></p>
+    </header>
+
+    <nav>
+        <button data-section="candidate">Candidate</button>
+        <button data-section="recruiter">Recruiter</button>
+        <button data-section="verification">Verification</button>
+    </nav>
+
+    <main>
+        <section id="candidate" class="panel">
+            <h2>Candidate Dashboard</h2>
+
+            <h3>Register Portfolio</h3>
+            <input id="candidateCid" placeholder="IPFS CID">
+            <input id="candidateHash" placeholder="Portfolio hash">
+            <button id="createBtn">Register Portfolio</button>
+            <button id="updateBtn">Update Portfolio</button>
+
+            <h3>Recruiter Permissions</h3>
+            <input id="recruiterAddress" placeholder="Recruiter wallet address">
+            <button id="authorizeBtn">Authorize Recruiter</button>
+            <button id="revokeBtn">Revoke Recruiter</button>
+
+            <h3>My Portfolio</h3>
+            <button id="myPortfolioBtn">View My Portfolio</button>
+            <div id="candidateResult"></div>
+        </section>
+
+        <section id="recruiter" class="panel hidden">
+            <h2>Recruiter Dashboard</h2>
+            <input id="targetCandidate" placeholder="Candidate wallet address">
+            <button id="getPortfolioBtn">Retrieve Portfolio</button>
+            <button id="downloadBtn">Download & Verify Dossier</button>
+            <p id="downloadResult"></p>
+            <div id="recruiterResult"></div>
+        </section>
+
+        <section id="verification" class="panel hidden">
+            <h2>Portfolio Verification</h2>
+            <input id="verifyCandidate" placeholder="Candidate wallet address">
+            <input id="verifyHash" placeholder="Portfolio hash">
+            <button id="verifyBtn">Verify Integrity</button>
+            <div id="verificationResult"></div>
+        </section>
+    </main>
+
+    <p id="status"></p>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

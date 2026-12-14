@@ -1,0 +1,7 @@
+node_modules/
+candidate/
+*.zip
+*.enc
+candidate-key.hex
+creds
+.env
